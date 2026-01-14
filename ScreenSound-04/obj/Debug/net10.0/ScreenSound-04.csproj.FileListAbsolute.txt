@@ -1,0 +1,14 @@
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\bin\Debug\net10.0\ScreenSound-04.exe
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\bin\Debug\net10.0\ScreenSound-04.deps.json
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\bin\Debug\net10.0\ScreenSound-04.runtimeconfig.json
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\bin\Debug\net10.0\ScreenSound-04.dll
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\bin\Debug\net10.0\ScreenSound-04.pdb
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.GeneratedMSBuildEditorConfig.editorconfig
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.AssemblyInfoInputs.cache
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.AssemblyInfo.cs
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.csproj.CoreCompileInputs.cache
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.dll
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\refint\ScreenSound-04.dll
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.pdb
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ScreenSound-04.genruntimeconfig.cache
+D:\Alura\Back-End\C#\ScreenSound-04\ScreenSound-04\obj\Debug\net10.0\ref\ScreenSound-04.dll
